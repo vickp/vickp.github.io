@@ -3,7 +3,7 @@
   "v": 1,
   "banner": true,
   "boost": [
-    { "from": "2026-12-11", "until": "2027-02-01", "ids": ["com.edenbit.yearendtax", "com.edenbit.cartax", "com.edenbit.unse", "com.edenbit.bible"] }
+    { "from": "2026-12-10", "until": "2027-02-01", "ids": ["com.edenbit.yearendtax", "com.edenbit.cartax", "com.edenbit.unse", "com.edenbit.bible"] }
   ],
   "first": {
     "com.edenbit.unse": ["com.satongpalja.app"]
