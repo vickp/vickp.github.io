@@ -1,5 +1,5 @@
 {
-  "_note": "이든비트 앱 서로 소개 원격 설정 (2026-12-10). 앱은 https://vickp.github.io/edenbit-xpromo.json 을 6시간마다 받아 캐시하고, 못 받으면 앱에 든 이 파일(assets/xpromo.json)을 쓴다. boost는 날짜 구간(from 이상, until 미만, 기기 날짜) 동안 맨 앞에 보여 줄 앱. 2월에 되돌리려면 boost를 비우거나 그대로 두면 until 이 지나 자동으로 꺼진다. off:true 앱은 아무 데도 안 나온다(성경 1독은 출시 뒤 off 를 지운다). first는 보내는 앱별로 가장 먼저 보여 줄 앱. label은 대체 배너 윗줄 문구(없으면 \"이든비트의 다른 앱\"). banner:false 면 빈 광고 자리 대체 배너를 끈다.",
+  "_note": "이든비트 앱 서로 소개 원격 설정 (2026-12-10). 앱은 https://vickp.github.io/edenbit-xpromo.json 을 6시간마다 받아 캐시하고, 못 받으면 앱에 든 이 파일(assets/xpromo.json)을 쓴다. boost는 날짜 구간(from 이상, until 미만, 기기 날짜) 동안 맨 앞에 보여 줄 앱. 2월에 되돌리려면 boost를 비우거나 그대로 두면 until 이 지나 자동으로 꺼진다. off:true 앱은 아무 데도 안 나온다(성경 1독은 출시 뒤 off 를 지운다). first는 보내는 앱별로 가장 먼저 보여 줄 앱. url(https)이 있으면 Play 대신 그 주소로 연다(UTM 자동 추가, 앱 v4.1부터). label은 대체 배너 윗줄 문구(없으면 \"이든비트의 다른 앱\"). banner:false 면 빈 광고 자리 대체 배너를 끈다.",
   "v": 1,
   "banner": true,
   "boost": [
@@ -13,7 +13,7 @@
     { "id": "com.edenbit.cartax", "name": "자동차세·유류비 계산기", "icon": "🚗", "tag": "생활", "desc": "1월 연납 할인액과 기름값 계산" },
     { "id": "com.edenbit.unse", "name": "2027 신년운세", "icon": "🎍", "tag": "생활", "desc": "정미년 한 해 운세" },
     { "id": "com.edenbit.bible", "name": "성경 1독", "icon": "📖", "tag": "생활", "desc": "하루 분량씩 1년 성경 통독", "off": true },
-    { "id": "com.satongpalja.app", "name": "사통팔자", "icon": "🔮", "tag": "운세", "desc": "사주와 운세 이야기", "label": "이든비트가 추천하는 앱" },
+    { "id": "com.satongpalja.app", "name": "사통팔자", "icon": "🔮", "tag": "운세", "desc": "사주와 운세 이야기", "url": "https://satongpalja.com/fortune-2027/free", "label": "이든비트가 추천하는 앱" },
     { "id": "com.edenbit.salarycalc", "name": "연봉 실수령액 계산기", "icon": "💰", "tag": "직장", "desc": "세후 월 실수령액 계산" },
     { "id": "com.edenbit.severancecalc", "name": "퇴직금·실업급여 계산기", "icon": "📦", "tag": "직장", "desc": "퇴직금과 구직급여 예상액" },
     { "id": "com.edenbit.hourlypay", "name": "시급·주휴수당 계산기", "icon": "⏱️", "tag": "직장", "desc": "알바비·주휴수당 자동 계산" },
