@@ -1,5 +1,5 @@
 {
-  "_note": "이든비트 앱 서로 소개 원격 설정 (2026-12-10). 앱은 https://vickp.github.io/edenbit-xpromo.json 을 6시간마다 받아 캐시하고, 못 받으면 앱에 든 이 파일(assets/xpromo.json)을 쓴다. boost는 날짜 구간(from 이상, until 미만, 기기 날짜) 동안 맨 앞에 보여 줄 앱. 2월에 되돌리려면 boost를 비우거나 그대로 두면 until 이 지나 자동으로 꺼진다. off:true 앱은 아무 데도 안 나온다(성경 1독은 출시 뒤 off 를 지운다). first는 보내는 앱별로 가장 먼저 보여 줄 앱. url(https)이 있으면 Play 대신 그 주소로 연다(UTM 자동 추가, 앱 v4.1부터). label은 대체 배너 윗줄 문구(없으면 \"이든비트의 다른 앱\"). banner:false 면 빈 광고 자리 대체 배너를 끈다.",
+  "_note": "이든비트 앱 서로 소개 원격 설정 (2026-12-10). 앱은 https://vickp.github.io/edenbit-xpromo.json 을 6시간마다 받아 캐시하고, 못 받으면 앱에 든 이 파일(assets/xpromo.json)을 쓴다. boost는 날짜 구간(from 이상, until 미만, 기기 날짜) 동안 맨 앞에 보여 줄 앱. 2월에 되돌리려면 boost를 비우거나 그대로 두면 until 이 지나 자동으로 꺼진다. off:true 앱은 아무 데도 안 나온다(성경 1독은 출시 뒤 off 를 지운다). first는 보내는 앱별로 가장 먼저 보여 줄 앱. hide는 보내는 앱별로 절대 안 보여 줄 앱(브랜드 분리, 앱 v4.2부터). url(https)이 있으면 Play 대신 그 주소로 연다(UTM 자동 추가, 앱 v4.1부터). label은 대체 배너 윗줄 문구(없으면 \"이든비트의 다른 앱\"). banner:false 면 빈 광고 자리 대체 배너를 끈다.",
   "v": 1,
   "banner": true,
   "boost": [
@@ -7,6 +7,9 @@
   ],
   "first": {
     "com.edenbit.unse": ["com.edenbit.sagyeseo", "com.satongpalja.app"]
+  },
+  "hide": {
+    "com.edenbit.sagyeseo": ["com.satongpalja.app"]
   },
   "apps": [
     { "id": "com.edenbit.yearendtax", "name": "연말정산 환급 계산기", "icon": "🧾", "tag": "직장", "desc": "2026년 귀속 환급액 미리 보기" },
