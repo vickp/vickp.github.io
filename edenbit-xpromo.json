@@ -3,7 +3,7 @@
   "v": 1,
   "banner": true,
   "boost": [
-    { "from": "2026-12-10", "until": "2027-02-01", "ids": ["com.edenbit.sagyeseo", "com.edenbit.yearendtax", "com.edenbit.cartax", "com.edenbit.unse", "com.edenbit.bible"] }
+    { "from": "2026-12-10", "until": "2027-02-01", "ids": ["com.edenbit.sagyeseo", "com.edenbit.annualleave", "com.edenbit.yearendtax", "com.edenbit.cartax", "com.edenbit.unse", "com.edenbit.bible"] }
   ],
   "first": {
     "com.edenbit.unse": ["com.edenbit.sagyeseo", "com.satongpalja.app"]
@@ -20,6 +20,7 @@
     { "id": "com.satongpalja.app", "name": "사통팔자", "icon": "🔮", "tag": "운세", "desc": "사주와 운세 이야기", "url": "https://satongpalja.com/fortune-2027/free", "label": "이든비트가 추천하는 앱" },
     { "id": "com.edenbit.salarycalc", "name": "연봉 실수령액 계산기", "icon": "💰", "tag": "직장", "desc": "세후 월 실수령액 계산" },
     { "id": "com.edenbit.severancecalc", "name": "퇴직금·실업급여 계산기", "icon": "📦", "tag": "직장", "desc": "퇴직금과 구직급여 예상액" },
+    { "id": "com.edenbit.annualleave", "name": "연차수당 계산기", "icon": "🏖️", "tag": "직장", "desc": "미사용 연차수당·퇴사 정산", "off": true },
     { "id": "com.edenbit.hourlypay", "name": "시급·주휴수당 계산기", "icon": "⏱️", "tag": "직장", "desc": "알바비·주휴수당 자동 계산" },
     { "id": "com.edenbit.insurancetax", "name": "4대보험·원천세 계산기", "icon": "📋", "tag": "직장", "desc": "인건비 4대보험·3.3% 계산" },
     { "id": "com.edenbit.loancalc", "name": "대출 이자 계산기", "icon": "🏦", "tag": "집", "desc": "상환 방식별 월 납입금" },
@@ -51,6 +52,7 @@
     "com.edenbit.salarycalc": ["com.edenbit.yearendtax", "com.edenbit.insurancetax", "com.edenbit.severancecalc"],
     "com.edenbit.yearendtax": ["com.edenbit.salarycalc", "com.edenbit.insurancetax", "com.edenbit.severancecalc"],
     "com.edenbit.severancecalc": ["com.edenbit.salarycalc", "com.edenbit.yearendtax", "com.edenbit.hourlypay"],
+    "com.edenbit.annualleave": ["com.edenbit.severancecalc", "com.edenbit.salarycalc", "com.edenbit.hourlypay"],
     "com.edenbit.hourlypay": ["com.edenbit.salarycalc", "com.edenbit.insurancetax", "com.edenbit.shiftcal"],
     "com.edenbit.loancalc": ["com.edenbit.acqtax", "com.edenbit.savingscalc", "com.edenbit.rentconvert"],
     "com.edenbit.rentconvert": ["com.edenbit.loancalc", "com.edenbit.electricbill", "com.edenbit.acqtax"],
