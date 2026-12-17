@@ -6,6 +6,22 @@
     { "from": "2026-12-10", "until": "2027-02-01", "ids": ["com.edenbit.sagyeseo", "com.edenbit.annualleave", "com.edenbit.yearendtax", "com.edenbit.cartax", "com.edenbit.unse", "com.edenbit.bible"] }
   ],
   "first": {
+    "com.edenbit.pdfslim": ["com.edenbit.dojang", "com.edenbit.photoclean"],
+    "com.edenbit.dojang": ["com.edenbit.pdfslim", "com.edenbit.photoclean"],
+    "com.edenbit.photoclean": ["com.edenbit.dojang", "com.edenbit.pdfslim"],
+    "com.edenbit.salarycalc": ["com.edenbit.insurancetax"],
+    "com.edenbit.hourlypay": ["com.edenbit.insurancetax", "com.edenbit.shiftcal"],
+    "com.edenbit.shiftcal": ["com.edenbit.hourlypay", "com.edenbit.insurancetax"],
+    "com.edenbit.insurancetax": ["com.edenbit.hourlypay", "com.edenbit.salarycalc"],
+    "com.edenbit.yearendtax": ["com.edenbit.insurancetax", "com.edenbit.salarycalc"],
+    "com.edenbit.severancecalc": ["com.edenbit.hourlypay"],
+    "com.edenbit.ladder": ["com.edenbit.teammaker", "com.edenbit.dutchpay"],
+    "com.edenbit.teammaker": ["com.edenbit.dutchpay", "com.edenbit.ladder"],
+    "com.edenbit.dutchpay": ["com.edenbit.teammaker", "com.edenbit.ladder"],
+    "com.edenbit.pyeongcalc": ["com.edenbit.rentconvert", "com.edenbit.acqtax"],
+    "com.edenbit.loancalc": ["com.edenbit.rentconvert", "com.edenbit.acqtax"],
+    "com.edenbit.rentconvert": ["com.edenbit.dojang"],
+    "com.edenbit.acqtax": ["com.edenbit.rentconvert"],
     "com.edenbit.unse": ["com.edenbit.sagyeseo", "com.satongpalja.app"]
   },
   "hide": {
@@ -42,7 +58,7 @@
     { "id": "com.edenbit.photoclean", "name": "사진 정보 지우개", "icon": "🧽", "tag": "도구", "desc": "사진 위치 정보 지우기" },
     { "id": "com.edenbit.ladder", "name": "사다리타기", "icon": "🪜", "tag": "놀이", "desc": "모임 순서 정하기", "en": "Ladder Game" },
     { "id": "com.edenbit.teammaker", "name": "팀 나누기", "icon": "👥", "tag": "놀이", "desc": "인원 무작위 팀 배정", "en": "Team Maker" },
-    { "id": "com.edenbit.dojang", "name": "도장 찍기", "icon": "💮", "tag": "놀이", "desc": "습관 도장판" },
+    { "id": "com.edenbit.dojang", "name": "전자도장 만들기", "icon": "💮", "tag": "도구", "desc": "PDF·사진에 도장 찍기" },
     { "id": "com.edenbit.scoreboard", "name": "점수판", "icon": "🏆", "tag": "놀이", "desc": "경기 점수 기록", "off": true },
     { "id": "com.edenbit.notenrechner", "name": "Notenrechner", "icon": "🎓", "tag": "de", "de": "Notenrechner" },
     { "id": "com.edenbit.bruttonetto", "name": "Brutto Netto Rechner", "icon": "💶", "tag": "de", "de": "Brutto Netto Rechner" },
