@@ -3,7 +3,8 @@
   "v": 1,
   "banner": true,
   "boost": [
-    { "from": "2026-12-10", "until": "2027-02-01", "ids": ["com.edenbit.sagyeseo", "com.edenbit.annualleave", "com.edenbit.yearendtax", "com.edenbit.cartax", "com.edenbit.unse", "com.edenbit.bible"] }
+    { "from": "2026-12-10", "until": "2027-01-11", "ids": ["com.edenbit.sagyeseo", "com.edenbit.bible", "com.edenbit.annualleave", "com.edenbit.unse", "com.edenbit.yearendtax", "com.edenbit.cartax"] },
+    { "from": "2027-01-11", "until": "2027-02-02", "ids": ["com.edenbit.sagyeseo", "com.edenbit.yearendtax", "com.edenbit.cartax", "com.edenbit.annualleave", "com.edenbit.unse", "com.edenbit.bible"] }
   ],
   "first": {
     "com.edenbit.pdfslim": ["com.edenbit.dojang", "com.edenbit.photoclean"],
